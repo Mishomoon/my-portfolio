@@ -2,16 +2,14 @@
 import { useTranslation } from 'react-i18next'
 import './About.css'
 
-import aboutCharacter from './assets/about-character.png'
-import naturePhoto from './assets/about-me-nature.png'
-import sunsetPhoto from './assets/about-me-sunset.png'
-
-import cupcakePhoto from './assets/about-me.cupcake.png'
-import browniePhoto from './assets/about-me-brownie.png'
-
-import bronxTale from './assets/about-mebronx-tale.png'
-import officePhoto from './assets/about-me-office.png'
-import coralinePhoto from './assets/about-me.coraline.png'
+import aboutCharacter from "../../assets/about-character.png";
+import naturePhoto from "../../assets/about-me-nature.png";
+import sunsetPhoto from "../../assets/about-me-sunset.png";
+import cupcakePhoto from "../../assets/about-me.cupcake.png";
+import browniePhoto from "../../assets/about-me-brownie.png";
+import bronxTale from "../../assets/about-mebronx-tale.png";
+import officePhoto from "../../assets/about-me-office.png";
+import coralinePhoto from "../../assets/about-me.coraline.png";
 
 function About({ onClose }) {
   const { t } = useTranslation()

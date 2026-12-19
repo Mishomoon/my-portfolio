@@ -2,11 +2,10 @@
 import { useState, useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import './App.css'
-import About from './About'
-import Skills from './Skills'
-import Projects from './Projects'
-import Contact from './Contact'
-
+import About from './components/About/About'
+import Skills from './components/Skills/Skills'
+import Projects from './components/Projects/Projects'
+import Contact from './components/Contact/Contact'
 
 import englishCV from './assets/Mashair_Jafer_CV_2026.pdf'
 import finnishCV from './assets/Ansioluettelo_Mashair_Jafer.pdf'
