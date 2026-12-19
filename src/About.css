@@ -1,0 +1,338 @@
+
+/* Window */
+
+.about-window {
+  width: min(540px, 90vw);
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 18px;
+  margin: auto;
+  background: #fff4df;
+  border: 7px solid #70462f;
+  border-radius: 13px;
+  box-shadow: 0 7px 0 #4e3024;
+  color: #513627;
+  font-family: monospace;
+}
+
+/* Header */
+
+.about-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f4b7a9;
+  border: 3px solid #754326;
+  padding: 6px 10px;
+  margin-bottom: 14px;
+  color: #513627;
+  font-family: monospace;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.about-close {
+  padding: 3px 7px;
+  background: #754326;
+  color: white;
+  border: 2px solid #422719;
+  border-radius: 0;
+  box-shadow: none;
+  font-family: monospace;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.about-close:hover {
+  background: #422719;
+}
+
+/* Layout */
+
+.about-scrapbook {
+  display: grid;
+  grid-template-columns: 125px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.about-side {
+  position: sticky;
+  top: 10px;
+  text-align: center;
+  padding-top: 5px;
+}
+
+.about-main {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+/* Portrait */
+
+.about-avatar-frame {
+  width: 125px;
+  height: 140px;
+  margin: 0 auto 12px;
+  padding: 5px;
+  box-sizing: border-box;
+  background: #f4b7a9;
+  border: 4px solid #70462f;
+  box-shadow: 3px 3px 0 #70462f;
+}
+
+.about-portrait {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.about-name {
+  margin: 10px 0 5px;
+  color: #513627;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.about-role {
+  max-width: 125px;
+  margin: 0 auto;
+  color: #765044;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* Cards */
+
+.scrap-card {
+  min-width: 0;
+  padding: 12px;
+  box-sizing: border-box;
+  background: #fff4df;
+  border: 1px solid #d6b38b;
+  border-radius: 7px;
+}
+
+.scrap-card h3 {
+  margin: -12px -12px 11px;
+  padding: 9px 12px;
+  background: #f4b7a9;
+  color: #513627;
+  border-bottom: 2px solid #754326;
+  border-radius: 5px 5px 0 0;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+/* Intro */
+
+.intro-content {
+  padding: 1px 3px;
+}
+
+.intro-card p {
+  margin: 8px 0;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.intro-card .intro-greeting {
+  margin-top: 0;
+  color: #86545b;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Interests */
+
+.interest-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.interest-list span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 6px 4px;
+  box-sizing: border-box;
+  background: #fffaf0;
+  border: 1px solid #d6b38b;
+  border-radius: 5px;
+  color: #60483f;
+  font-size: 9px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* Personal photos */
+
+.section-description {
+  margin: 0 0 10px;
+  color: #80665c;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.personal-photo-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.small-photo {
+  width: 65px;
+  margin: 0;
+  padding: 4px 4px 6px;
+  box-sizing: border-box;
+  background: #fffdf8;
+  border: 1px solid #dfc7b7;
+  box-shadow: 2px 3px 5px #7d59451f;
+}
+
+.small-photo:nth-child(odd) {
+  transform: rotate(-2deg);
+}
+
+.small-photo:nth-child(even) {
+  transform: rotate(2deg);
+}
+
+.small-photo img {
+  display: block;
+  width: 100%;
+  height: 62px;
+  object-fit: cover;
+}
+
+.small-photo figcaption {
+  margin-top: 5px;
+  color: #765044;
+  font-size: 8px;
+  text-align: center;
+}
+
+.personal-note {
+  margin: 12px 2px 2px;
+  color: #60483f;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* Movies */
+
+.movie-collage {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 8px;
+}
+
+.movie-collage figure {
+  width: 76px;
+  margin: 0;
+  padding: 4px;
+  box-sizing: border-box;
+  background: #fffdf8;
+  border: 1px solid #dfc7b7;
+  box-shadow: 2px 3px 5px #7d59451f;
+}
+
+.movie-collage figure:nth-child(1) {
+  transform: rotate(-2deg);
+}
+
+.movie-collage figure:nth-child(2) {
+  transform: rotate(2deg) translateY(3px);
+}
+
+.movie-collage figure:nth-child(3) {
+  transform: rotate(-1deg);
+}
+
+.movie-collage img {
+  display: block;
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+}
+
+.movie-collage figcaption {
+  margin-top: 5px;
+  color: #765044;
+  font-size: 8px;
+  text-align: center;
+}
+
+/* Scrollbar */
+
+.about-window::-webkit-scrollbar {
+  width: 8px;
+}
+
+.about-window::-webkit-scrollbar-track {
+  background: #fff4df;
+}
+
+.about-window::-webkit-scrollbar-thumb {
+  background: #c99a83;
+  border: 2px solid #fff4df;
+  border-radius: 10px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .about-window {
+    width: 90vw;
+    max-height: calc(100vh - 80px);
+    padding: 10px;
+    border-width: 5px;
+  }
+
+  .about-header {
+    padding: 6px 9px;
+    margin-bottom: 12px;
+    font-size: 15px;
+  }
+
+  .about-scrapbook {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .about-side {
+    position: static;
+    padding-top: 0;
+  }
+
+  .about-avatar-frame {
+    width: 145px;
+    height: 155px;
+  }
+
+  .about-role {
+    max-width: 180px;
+  }
+
+  .interest-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .small-photo {
+    width: 65px;
+  }
+
+  .movie-collage {
+    gap: 7px;
+  }
+}

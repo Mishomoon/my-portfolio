@@ -1,0 +1,142 @@
+
+{
+  "nav": {
+    "home": "KOTI",
+    "about": "MINUSTA",
+    "skills": "TAIDOT",
+    "projects": "PROJEKTIT",
+    "contact": "YHTEYS"
+  },
+  "welcome": {
+    "title": "Tervetuloa",
+    "portfolio": "portfoliooni!",
+    "description": "Tutustu maailmaani, hyppää palikoille ja opi lisää minusta!"
+  },
+  "controls": {
+    "move": "Liiku",
+    "jump": "Hyppää",
+    "hitBlocks": "Hyppää palikoihin",
+    "explore": "ja tutustu!"
+  },
+  "theme": {
+    "day": "☀️ Päivätila",
+    "night": "🌙 Yötila"
+  },
+  
+"about": {
+  "title": "Minusta",
+  "description": "Tutustu minuun ja matkaani.",
+  "header": "♡ MINUSTA",
+  "close": "Sulje Minusta-ikkuna",
+  "portraitAlt": "Piirretty muotokuva minusta",
+  "role": "IT-opiskelija ja tuleva ohjelmistokehittäjä",
+  "introTitle": "♡ HIEMAN MINUSTA",
+  "greeting": "Hei, olen Mashair!",
+  "intro1": "Opiskelen tietotekniikkaa Oulun ammattikorkeakoulussa (Oamk). Tykkään tutustua teknologiaan, ratkaista ongelmia ja luoda uusia asioita.",
+  "intro2": "Olen kiinnostunut ohjelmistokehityksestä, verkkoteknologioista ja pilvipalveluista. Kouluprojektien kautta olen saanut käytännön kokemusta sovellusten kehittämisestä, tietokantojen käytöstä ja ryhmätyöskentelystä.",
+  "intro3": "Olen utelias ja luova, ja haluan aina oppia uutta. Tavoitteeni on kehittää taitojani ja tulla hyväksi ohjelmistokehittäjäksi.",
+  "interestsTitle": "♡ TEKNIIKKA JA KIINNOSTUKSEN KOHTEET",
+  "interests": [
+    "Frontend-kehitys",
+    "Backend-kehitys",
+    "React ja JavaScript",
+    "HTML ja CSS",
+    "Python-ohjelmointi",
+    "Tietokantojen hallinta",
+    "PostgreSQL ja MySQL",
+    "Pilviteknologiat",
+    "Docker ja Kubernetes",
+    "Ohjelmistotestaus",
+    "UI/UX-suunnittelu",
+    "API-rajapinnat ja integraatiot"
+  ],
+  "personalTitle": "♡ MUUT KUIN TEKNOLOGIAAN LIITTYVÄT KIINNOSTUKSENI",
+  "personalDescription": "Muutamia asioita, joista pidän koodaamisen lisäksi.",
+  "photoAlt": {
+    "cupcakes": "Itse tehtyjä kuppikakkuja",
+    "brownies": "Itse tehtyjä brownieita",
+    "nature": "Rauhallinen luonto",
+    "sunset": "Auringonlasku veden äärellä"
+  },
+  "baking": "Leivonta",
+  "sweetTreats": "Herkut",
+  "nature": "Luonto",
+  "photography": "Valokuvaus",
+  "personalNote": "Tykkään myös käydä kuntosalilla, katsoa elokuvia, tutustua eri kulttuureihin ja oppia uusia asioita.",
+  "favouritesTitle": "♡ MUUTAMIA SUOSIKKEJANI"
+},
+
+ 
+"skills": {
+  "title": "Taitoni",
+  "description": "Teknologiat ja työkalut, joita käytän.",
+  "header": "TAITONI",
+  "close": "Sulje taitoikkuna",
+  "toolbox": "TYÖKALUPAKKINI ♡",
+  "subtitle": "Mitä olen oppinut tähän mennessä",
+  "footer": "Aina on lisää opittavaa",
+  "more": "LISÄÄ TYÖKALUPAKISSANI",
+  "groups": {
+    "frontend": "FRONTEND-KEHITYS",
+    "backend": "BACKEND-KEHITYS",
+    "tools": "MUUT TYÖKALUT JA TEKNOLOGIAT",
+    "cloud": "PILVIPALVELUT JA JÄRJESTELMÄT"
+  }
+}
+,
+ 
+"projects": {
+  "title": "Projektini",
+  "description": "Tutustu töihini.",
+  "header": "PROJEKTINI",
+  "close": "Sulje projekti-ikkuna",
+  "keyFeatures": "Tärkeimmät ominaisuudet",
+  "features": "Ominaisuudet",
+  "technologies": "Teknologiat",
+  "liveDemo": "Kokeile sovellusta",
+  "github": "GitHub-repositorio",
+  "rio": {
+    "title": "RIO Cinema — Elokuvateatterin hallintajärjestelmä",
+    "subtitle": "Full-stack-verkkosovellus · 2026 · Ryhmäprojekti",
+    "description": "Kehitimme RIO Cinemalle elokuvateatterin hallintajärjestelmän, joka toimii Oulussa ja Tampereella. Asiakkaat voivat selata elokuvia, valita paikkoja ja ostaa lippuja. Henkilökunta ja ylläpitäjät voivat hallita elokuvateatterin toimintaa.",
+    "features": [
+      "Elokuvien selaaminen, näytösajat ja trailerit",
+      "Paikkojen valinta ja lippujen varaaminen verkossa",
+      "Stripe-maksujärjestelmän integrointi",
+      "Asiakastilit ja käyttäjärooleihin perustuvat käyttöoikeudet",
+      "Henkilökunnan hallintapaneeli ja lippujen tarkistus",
+      "Ylläpitäjän hallintapaneeli elokuville, näytösajoille ja varauksille",
+      "Yritysvarausten pyynnöt",
+      "Sähköpostivahvistukset ja digitaaliset liput"
+    ],
+    "note": "Toteutimme projektin yhdessä osana Advanced Web Applications -opintojaksoa. Sain käytännön kokemusta full-stack-kehityksestä, tietokantojen hallinnasta, API-integraatioista, testauksesta, käyttöönotosta ja tiimityöskentelystä."
+  },
+  "gfe": {
+    "title": "GFE — Gig For Everyone",
+    "subtitle": "Full-stack-verkkosovellus · 2025",
+    "description": "Verkkoalusta, joka yhdistää pieniä paikallisia töitä tarvitsevat ihmiset ja työntekijät, jotka etsivät keikkatöitä.",
+    "features": [
+      "Käyttäjän rekisteröityminen ja kirjautuminen",
+      "Keikkatöiden selaaminen ja julkaiseminen",
+      "Työhakemukset ja hakijoiden hallinta",
+      "Käyttäjäprofiilit ja hallintapaneelit",
+      "Viestintäjärjestelmä"
+    ],
+    "note": "Toteutimme projektin yhdessä opiskelukavereideni kanssa osana IT-opintojamme. Projekti esittelee full-stack-verkkokehityksen taitojamme ja tiimityöskentelyämme."
+  }
+}
+,
+ 
+"contact": {
+  "title": "Ota yhteyttä",
+  "description": "Pidetään yhteyttä!",
+  "header": "OTA YHTEYTTÄ",
+  "close": "Sulje yhteysikkuna",
+  "intro": "Ollaan yhteydessä! 💌",
+  "email": "Lähetä sähköpostia",
+  "call": "Soita minulle",
+  "whatsapp": "WhatsApp",
+  "footer": "🌷 Kiitos, kun vierailit portfoliossani!"
+}
+
+}

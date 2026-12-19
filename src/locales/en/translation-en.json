@@ -1,0 +1,142 @@
+
+{
+  "nav": {
+    "home": "HOME",
+    "about": "ABOUT",
+    "skills": "SKILLS",
+    "projects": "PROJECTS",
+    "contact": "CONTACT"
+  },
+  "welcome": {
+    "title": "Welcome to",
+    "portfolio": "my Portfolio!",
+    "description": "Explore my world, jump on the blocks and learn more about me!"
+  },
+  "controls": {
+    "move": "Move",
+    "jump": "Jump",
+    "hitBlocks": "Hit blocks",
+    "explore": "to explore!"
+  },
+  "theme": {
+    "day": "☀️ Day mode",
+    "night": "🌙 Night mode"
+  },
+ 
+"about": {
+  "title": "About Me",
+  "description": "Get to know me and my journey.",
+  "header": "♡ ABOUT ME",
+  "close": "Close About window",
+  "portraitAlt": "Illustrated portrait of me",
+  "role": "IT Student & Aspiring Developer",
+  "introTitle": "♡ A LITTLE ABOUT ME",
+  "greeting": "Hi, I'm Mashair!",
+  "intro1": "I'm an Information Technology student at Oulu University of Applied Sciences (Oamk). I enjoy exploring technology, solving problems and creating things.",
+  "intro2": "I'm interested in software development, web technologies and cloud computing. Through university projects, I've gained hands-on experience building applications, working with databases and collaborating with others.",
+  "intro3": "I'm curious, creative and always open to learning something new. My goal is to keep developing my skills and become a confident software developer.",
+  "interestsTitle": "♡ TECHNICAL INTERESTS",
+  "interests": [
+    "Frontend development",
+    "Backend development",
+    "React & JavaScript",
+    "HTML & CSS",
+    "Python programming",
+    "Database management",
+    "PostgreSQL & MySQL",
+    "Cloud technologies",
+    "Docker & Kubernetes",
+    "Software testing",
+    "UI/UX design",
+    "APIs & integration"
+  ],
+  "personalTitle": "♡ BEYOND TECHNOLOGY",
+  "personalDescription": "A few things I enjoy outside of coding.",
+  "photoAlt": {
+    "cupcakes": "Homemade cupcakes",
+    "brownies": "Homemade brownies",
+    "nature": "Peaceful nature",
+    "sunset": "Sunset by the water"
+  },
+  "baking": "Baking",
+  "sweetTreats": "Sweet treats",
+  "nature": "Nature",
+  "photography": "Photography",
+  "personalNote": "I also enjoy going to the gym, watching movies, discovering different cultures and spending time learning new things.",
+  "favouritesTitle": "♡ A FEW FAVOURITES"
+},
+
+ 
+"skills": {
+  "title": "My Skills",
+  "description": "Technologies and tools I work with.",
+  "header": "MY SKILLS",
+  "close": "Close skills window",
+  "toolbox": "MY TOOLBOX ♡",
+  "subtitle": "Things I've learned so far",
+  "footer": "There's more to learn",
+  "more": "MORE IN MY TOOLBOX",
+  "groups": {
+    "frontend": "FRONTEND DEVELOPMENT",
+    "backend": "BACKEND DEVELOPMENT",
+    "tools": "OTHER TOOLS & TECHNOLOGIES",
+    "cloud": "CLOUD & SYSTEMS"
+  }
+}
+,
+ 
+"projects": {
+  "title": "My Projects",
+  "description": "Explore some of my work.",
+  "header": "MY PROJECTS",
+  "close": "Close projects window",
+  "keyFeatures": "Key Features",
+  "features": "Features",
+  "technologies": "Technologies",
+  "liveDemo": "Live Demo",
+  "github": "GitHub Repository",
+  "rio": {
+    "title": "RIO Cinema — Movie Theater Management System",
+    "subtitle": "Full-Stack Web Application · 2026 · Team Project",
+    "description": "A full-stack cinema management platform developed for RIO Cinema in Oulu and Tampere. The system allows customers to browse movies, book seats and purchase tickets, while staff and administrators manage cinema operations.",
+    "features": [
+      "Movie browsing, showtimes and trailers",
+      "Seat selection and online ticket reservations",
+      "Stripe payment integration",
+      "Customer accounts and role-based access",
+      "Staff dashboard and ticket validation",
+      "Admin dashboard for movies, showtimes and bookings",
+      "Corporate booking requests",
+      "Email confirmations and digital tickets"
+    ],
+    "note": "Developed collaboratively as part of an Advanced Web Applications project. Gained practical experience in full-stack development, database management, API integration, testing, deployment and team collaboration."
+  },
+  "gfe": {
+    "title": "GFE — Gig For Everyone",
+    "subtitle": "Full-Stack Web Application · 2025",
+    "description": "A web platform that connects people who need small local jobs with workers looking for gigs.",
+    "features": [
+      "User registration and login",
+      "Browse and post gigs",
+      "Job applications and applicant management",
+      "User profiles and dashboards",
+      "Messaging system"
+    ],
+    "note": "Created with my classmates as part of our IT studies. This project showcases our skills in full-stack web development and teamwork."
+  }
+}
+,
+ 
+"contact": {
+  "title": "Get in Touch",
+  "description": "Let's connect!",
+  "header": "CONTACT ME",
+  "close": "Close contact window",
+  "intro": "Let's connect! 💌",
+  "email": "Email Me",
+  "call": "Call Me",
+  "whatsapp": "WhatsApp",
+  "footer": "🌷 Thanks for visiting my portfolio!"
+}
+
+}
