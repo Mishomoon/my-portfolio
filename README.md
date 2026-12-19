@@ -1,16 +1,108 @@
-# React + Vite
+# ♡ My Interactive Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio! This project is an interactive, pixel-art-inspired website where I showcase my background, technical skills, projects and contact information.
 
-Currently, two official plugins are available:
+Built with React and Vite, the portfolio combines a playful retro-game aesthetic with an interactive experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **Interactive pixel-art world** – Explore the portfolio using a game-inspired character.
+- **Character movement** – Move, jump and interact with different elements.
+- **Interactive sections** – Discover About, Skills, Projects and Contact through interactive blocks.
+- **English and Finnish** – Switch between two languages.
+- **Day and night themes** – Change the visual atmosphere.
+- **CV downloads** – View my CV in English or Finnish.
+- **Responsive interface** – Designed to work across different screen sizes.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies
 
-## Expanding the ESLint configuration
+| Category | Technologies |
+|---|---|
+| Frontend | React, JavaScript, HTML5 |
+| Styling | CSS3 |
+| Build Tool | Vite |
+| Internationalization | i18next, react-i18next |
+| Development Tools | Git, GitHub, VS Code |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📁 Project Structure
+
+```text
+my-portfolio/
+│
+├── public/
+│   └── Static public files
+│
+├── src/
+│   ├── assets/
+│   │   ├── Images
+│   │   ├── Character sprites
+│   │   ├── Backgrounds
+│   │   └── CV documents
+│   │
+│   ├── locales/
+│   │   ├── en/
+│   │   └── fi/
+│   │
+│   ├── About.jsx
+│   ├── Skills.jsx
+│   ├── Projects.jsx
+│   ├── Contact.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   ├── i18n.js
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Mishomoon/my-portfolio.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd my-portfolio
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+### 5. Create a production build
+
+```bash
+npm run build
+```
+
+## 👩‍💻 About Me
+
+I'm an IT student at Oulu University of Applied Sciences (OAMK), interested in software development, web technologies and creating interactive digital experiences.
+
+I enjoy learning new technologies and turning creative ideas into functional projects.
+
+## 🔗 Connect With Me
+
+- **GitHub:** [Mishomoon](https://github.com/Mishomoon)
+- **LinkedIn:** [Mashair Jafer](https://www.linkedin.com/in/mashair-jafer-9097232aa/)
+- **Email:** mashairjafer3@gmail.com
+
+---
+
+*Made with ♡ and a little pixel magic.*
