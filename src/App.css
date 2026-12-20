@@ -1,24 +1,18 @@
 
+/* =========================================
+   GLOBAL GAME LAYOUT
+========================================= */
+
 * {
   box-sizing: border-box;
-}
-
-html,
-body,
-#root {
-  width: 100%;
-  min-height: 100%;
-  margin: 0;
-}
-
-body {
-  overflow: hidden;
 }
 
 .portfolio-background {
   position: relative;
   width: 100%;
   height: 100vh;
+  height: 100dvh;
+  min-height: 500px;
   overflow: hidden;
   background-color: #168de0;
   background-image: inherit;
@@ -26,9 +20,8 @@ body {
   background-repeat: repeat-x;
   background-position: 0 bottom;
   animation: world-scroll 35s linear infinite;
+  transition: background-color 0.4s ease;
 }
-
-
 
 @keyframes world-scroll {
   from {
@@ -40,27 +33,25 @@ body {
   }
 }
 
-/* Compact day/night button */
+/* =========================================
+   THEME BUTTON
+========================================= */
+
 .theme-toggle {
   position: absolute;
   top: 16px;
   right: 24px;
   z-index: 25;
-
   padding: 7px 10px;
   min-height: 34px;
-
   background: #ffe8bd;
   color: #392719;
-
   border: 3px solid #754323;
   border-radius: 7px;
   box-shadow: 0 3px 0 #4b2b1b;
-
   font-family: monospace;
   font-size: 12px;
   font-weight: bold;
-
   cursor: pointer;
 }
 
@@ -73,35 +64,21 @@ body {
   box-shadow: 0 1px 0 #4b2b1b;
 }
 
-
-
-
-.portfolio-background {
-  transition: background-color 0.4s ease;
-}
-
-@media (max-width: 600px) {
-  .theme-toggle {
-    top: 76px;
-    right: 16px;
-  }
-}
-
-
+/* =========================================
+   WELCOME CARD
+========================================= */
 
 .welcome-card {
   position: absolute;
   top: 60px;
   left: 5%;
   z-index: 2;
-  width: 420px;
-  max-width: 70%;
-  padding: 4px 6px;
-
-  background: #ffe8bd; 
+  width: 400px;
+  max-width: calc(100vw - 40px);
+  padding: 8px 10px;
+  background: #ffe8bd;
   color: #30251e;
   border: 4px solid #805334;
-
   border-radius: 0;
   clip-path: polygon(
     12px 0,
@@ -158,23 +135,9 @@ body {
   text-shadow: 1px 2px #9e4262;
 }
 
-@media (max-width: 600px) {
-  .welcome-card {
-    top: 145px;
-    left: 5%;
-    width: 330px;
-    padding: 18px;
-  }
-
-  .welcome-card h1 {
-    font-size: 9px;
-  }
-
-  .welcome-card p {
-    font-size: 10px;
-  }
-}
-
+/* =========================================
+   GLITCH TEXT
+========================================= */
 
 .glitch-text {
   display: inline-block;
@@ -203,8 +166,9 @@ body {
   }
 }
 
-
-
+/* =========================================
+   PLAYER CHARACTER
+========================================= */
 
 .player {
   position: absolute;
@@ -238,30 +202,24 @@ body {
   }
 }
 
-
-
+/* =========================================
+   DESKTOP INSTRUCTION SIGN
+========================================= */
 
 .controls-sign {
   position: absolute;
   top: 59%;
   left: 53px;
   z-index: 5;
-
   width: 200px;
   padding: 8px;
-  box-sizing: border-box;
-
-  background: #ffe8bd; 
+  background: #ffe8bd;
   border: 4px solid #754323;
-  border-radius: 0;
-
   box-shadow: 6px 6px 0 #754323;
-
   color: #392719;
   font-family: monospace;
   font-size: 17px;
   font-weight: bold;
-
   cursor: grab;
   touch-action: none;
   user-select: none;
@@ -273,10 +231,8 @@ body {
 
 .sign-content {
   background: #fff0c7;
-  border: none;
   padding: 10px;
 }
-
 
 .sign-row {
   display: flex;
@@ -295,33 +251,31 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-
   min-width: 25px;
   height: 25px;
   padding: 0 3px;
-
   background: #fff0d1;
   border: 2px solid #684329;
   border-radius: 4px;
   box-shadow: 0 2px 0 #684329;
-
   font-size: 16px;
   font-weight: bold;
 }
 
+/* =========================================
+   NAVIGATION
+========================================= */
 
 .game-nav {
   position: absolute;
   top: 14px;
-  left: 670px;
+  right: 280px;
   z-index: 20;
-
   display: flex;
   align-items: center;
   gap: 8px;
-
   width: auto;
-  max-width: calc(100% - 220px);
+  max-width: calc(100% - 300px);
 }
 
 .nav-button {
@@ -329,22 +283,17 @@ body {
   align-items: center;
   justify-content: center;
   gap: 6px;
-
   padding: 6px 10px;
   min-height: 34px;
-
   background: #ffe8bd;
   color: #392719;
-
   border: 3px solid #754323;
   border-radius: 7px;
   box-shadow: 0 3px 0 #4b2b1b;
-
   font-family: monospace;
   font-size: 12px;
   font-weight: bold;
   white-space: nowrap;
-
   cursor: pointer;
   transition: transform 0.12s, background 0.12s;
 }
@@ -367,29 +316,47 @@ body {
   background: #ffb923;
 }
 
+/* =========================================
+   LANGUAGE SWITCH
+========================================= */
 
-@media (max-width: 650px) {
-  .game-nav {
-    left: 8px;
-    top: 10px;
-    gap: 4px;
-    max-width: calc(100% - 125px);
-  }
-
-  .nav-button {
-    gap: 3px;
-    padding: 5px 5px;
-    min-height: 29px;
-    font-size: 9px;
-    border-width: 2px;
-  }
-
-  .nav-button span {
-    font-size: 11px;
-  }
+.language-toggle {
+  position: absolute;
+  top: 16px;
+  right: 150px;
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
+.language-toggle button {
+  padding: 7px 10px;
+  min-height: 34px;
+  background: #ffe8bd;
+  color: #392719;
+  border: 3px solid #754323;
+  border-radius: 7px;
+  box-shadow: 0 3px 0 #4b2b1b;
+  font-family: monospace;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
 
+.language-toggle button.active,
+.language-toggle button:hover {
+  background: #f4b7a9;
+}
+
+.language-toggle button:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #4b2b1b;
+}
+
+/* =========================================
+   SOCIAL LINKS
+========================================= */
 
 .social-bar {
   position: absolute;
@@ -397,12 +364,10 @@ body {
   left: 90%;
   transform: translateX(-50%);
   z-index: 15;
-
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 12px;
-
   padding: 4px 18px;
   background: #ffe8bd;
   border: 3px solid #754323;
@@ -414,10 +379,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: 32px;
   height: 32px;
-
   color: #29251f;
   text-decoration: none;
   cursor: pointer;
@@ -438,26 +401,33 @@ body {
   transform: translateY(-3px);
 }
 
-@media (max-width: 600px) {
-  .social-bar {
-    bottom: 14px;
-    gap: 10px;
-    padding: 6px 12px;
-  }
-
-  .social-link {
-    width: 27px;
-    height: 27px;
-  }
-
-  .social-link svg {
-    width: 24px;
-    height: 24px;
-  }
+.cv-social-link {
+  appearance: none;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: none;
 }
 
+.cv-social-link svg {
+  width: 32px;
+  height: 32px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 
-
+/* =========================================
+   GAME WORLD AND QUESTION BLOCKS
+========================================= */
 
 .world-sections {
   position: absolute;
@@ -495,127 +465,71 @@ body {
   top: 20%;
 }
 
-
-
 .world-label {
   padding: 3px 8px;
   min-width: 0;
   text-align: center;
   line-height: 1.1;
-
   background: #ffe8bd;
   color: #392719;
   border: 2px solid #754323;
   border-radius: 4px;
   box-shadow: 0 2px 0 #4b2b1b;
-
   font-family: monospace;
   font-size: 10px;
   font-weight: bold;
 }
 
 .question-block {
+  position: relative;
   width: 41px;
   height: 41px;
   box-sizing: border-box;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   background: #ffbd20;
   color: white;
   border: 3px solid #985517;
   border-radius: 3px;
-
   box-shadow:
     inset 0 0 0 2px #ffe76a,
     2px 3px 0 #754323;
-
   font-family: monospace;
   font-size: 30px;
   font-weight: bold;
   text-shadow: 2px 2px #bd701a;
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+  will-change: transform;
 }
-
 
 .grass-platform {
   width: 64px;
   height: 23px;
   margin-top: 0;
-
   background: linear-gradient(
     to bottom,
     #51d638 0 22%,
     #218c2c 22% 38%,
     #a56a3b 38% 100%
   );
-
   border: 2px solid #287d2a;
   border-radius: 3px 3px 8px 8px;
   box-shadow: inset 0 -4px 0 #684126;
-
   clip-path: polygon(
     0 0, 100% 0, 100% 65%,
     85% 100%, 15% 100%, 0 65%
   );
 }
 
-
-
-@media (max-width: 600px) {
- .world-about {
-  left: 9%;
-  top: 38%;
-}
-
-.world-skills {
-  left: 25%;
-  top: 34%;
-}
-
-.world-projects {
-  left: 42%;
-  top: 38%;
-}
-
-.world-contact {
-  left: 59%;
-  top: 34%;
-}
-
-
-  .question-block {
-    width: 36px;
-    height: 36px;
-    font-size: 26px;
-  }
-
-  .grass-platform {
-    width: 52px;
-    height: 20px;
-  }
-
-  .world-label {
-    min-width: 0;
-    padding: 4px 6px;
-    font-size: 9px;
-  }
-}
-
-
-.question-block {
-  position: relative;
-  will-change: transform;
-}
-
-
 .question-block.brick-bounce {
   animation: brick-bump 0.18s ease-out;
 }
 
 @keyframes brick-bump {
-  0% {
+  0%, 100% {
     transform: translateY(0);
   }
 
@@ -626,242 +540,77 @@ body {
   55% {
     transform: translateY(-12px);
   }
-
-  100% {
-    transform: translateY(0);
-  }
 }
 
+/* =========================================
+   MOBILE HELP
+========================================= */
 
-
-/* Night mode */
-.portfolio-background.night-mode .nav-button {
-  background-color: #3b3858;
-  color: #fff0cf;
-  border-color: #211f38;
+.mobile-help {
+  display: none;
 }
 
-.portfolio-background.night-mode .nav-button:hover {
-  background-color: #51486f;
-}
-
-.portfolio-background.night-mode .welcome-card {
-  background-color: #292d52;
-  color: #fff0cf;
-  border-color: #a78bba;
-}
-
-.portfolio-background.night-mode .theme-toggle {
-  background-color: #3b3858;
-  color: #fff0cf;
-  border-color: #a78bba;
-}
-
-
-/* ===== NIGHT MODE: ALL POPUP WINDOWS ===== */
-
-.portfolio-background.night-mode .about-overlay {
-  background: rgba(5, 8, 25, 0.55);
-}
-
-/* Main popup panels */
-.portfolio-background.night-mode .about-window,
-.portfolio-background.night-mode .skills-window,
-.portfolio-background.night-mode .projects-window,
-.portfolio-background.night-mode .contact-window {
-  background-color: #242642;
-  color: #fff0cf;
-  border-color: #88709f;
-  box-shadow: 0 6px 0 #15152b;
-}
-
-/* Pink popup headers become purple */
-.portfolio-background.night-mode .about-header,
-.portfolio-background.night-mode .skills-header,
-.portfolio-background.night-mode .projects-header,
-.portfolio-background.night-mode .contact-header {
-  background-color: #514365;
-  color: #fff0cf;
-  border-color: #88709f;
-}
-
-/* Close buttons */
-.portfolio-background.night-mode .about-close,
-.portfolio-background.night-mode .skills-close,
-.portfolio-background.night-mode .projects-close,
-.portfolio-background.night-mode .contact-close {
-  background-color: #302b43;
-  color: #fff0cf;
-  border-color: #b29ac7;
-}
-
-/* Skill labels */
-.portfolio-background.night-mode .skill-list span {
-  background-color: #353653;
-  color: #fff0cf;
-  border-color: #88709f;
-}
-
-/* Project and contact links */
-.portfolio-background.night-mode .projects-links a,
-.portfolio-background.night-mode .contact-links a {
-  background-color: #514365;
-  color: #fff0cf;
-  border-color: #b29ac7;
-  box-shadow: 0 3px 0 #15152b;
-}
-
-/* Navigation buttons */
-.portfolio-background.night-mode .nav-button {
-  background-color: #514365;
-  color: #fff0cf;
-  border-color: #30243b;
-}
-
-.portfolio-background.night-mode .nav-button:hover {
-  background-color: #6a587f;
-}
-
-/* Welcome card */
-.portfolio-background.night-mode .welcome-card {
-  background-color: #242642;
-  color: #fff0cf;
-  border-color: #88709f;
-}
-
-/* Night toggle */
-.portfolio-background.night-mode .theme-toggle {
-  background-color: #514365;
-  color: #fff0cf;
-  border-color: #b29ac7;
-}
-
-/* Night mode: instruction sign */
-.portfolio-background.night-mode .controls-sign {
-  background-color: #292642;
-  color: #fff0cf;
-  border-color: #88709f;
-  box-shadow: 0 6px 0 #17152b;
-}
-
-.portfolio-background.night-mode .controls-sign .sign-content {
-  background-color: #35304f;
-  color: #fff0cf;
-}
-
-.portfolio-background.night-mode .controls-sign .key {
-  background-color: #514365;
-  color: #fff0cf;
-  border-color: #b29ac7;
-}
-
-/* Night mode: labels above question blocks */
-.portfolio-background.night-mode .world-label {
-  background-color: #514365;
-  color: #fff0cf;
-  border-color: #b29ac7;
-  box-shadow: 0 3px 0 #211f38;
-}
-
-
-.about-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 1000;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  box-sizing: border-box;
-  overflow: auto;
-  background: rgba(0, 0, 0, 0.45);
-}
-
-/* Night mode: social links */
-
-.portfolio-background.night-mode .social-bar {
-  background: #3b3858;
-  border-color: #a78bba;
-  box-shadow: 0 4px 0 #211f38;
-}
-
-.portfolio-background.night-mode .social-link {
-  color: #fff0cf;
-}
-
-.portfolio-background.night-mode .social-link:hover {
-  color: #f4b7d5;
-}
-
-/* Language buttons - match Night mode */
-.language-toggle {
-  position: absolute;
-  top: 16px;
-  right: 150px;
-  z-index: 25;
-
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.language-toggle button {
-  padding: 7px 10px;
-  min-height: 34px;
-
+.mobile-help-button {
+  width: 38px;
+  height: 38px;
   background: #ffe8bd;
   color: #392719;
-
   border: 3px solid #754323;
   border-radius: 7px;
   box-shadow: 0 3px 0 #4b2b1b;
-
-  font-family: monospace;
-  font-size: 12px;
+  font-size: 22px;
   font-weight: bold;
-
   cursor: pointer;
 }
 
-.language-toggle button.active {
-  background: #f4b7a9;
+.mobile-help-panel {
+  position: absolute;
+  bottom: 48px;
+  left: 0;
+  width: 175px;
+  padding: 10px;
+  background: #ffe8bd;
+  color: #392719;
+  border: 3px solid #754323;
+  box-shadow: 4px 4px 0 #4b2b1b;
+  font-family: monospace;
+  font-size: 12px;
 }
 
-.language-toggle button:hover {
-  background: #f4b7a9;
+.mobile-help-panel p {
+  margin: 6px 0;
 }
 
-.language-toggle button:active {
-  transform: translateY(2px);
+/* =========================================
+   MOBILE GAME CONTROLS
+========================================= */
+
+.mobile-game-controls {
+  display: none;
+}
+
+.mobile-game-controls button {
+  width: 55px;
+  height: 55px;
+  border: 3px solid #754323;
+  border-radius: 10px;
+  background: #ffe8bd;
+  color: #392719;
+  box-shadow: 0 4px 0 #4b2b1b;
+  font-size: 30px;
+  font-weight: bold;
+  touch-action: none;
+  user-select: none;
+}
+
+.mobile-game-controls button:active {
+  transform: translateY(3px);
   box-shadow: 0 1px 0 #4b2b1b;
 }
 
-/* Language buttons in night mode */
-.portfolio-background.night-mode .language-toggle button {
-  background: #514365;
-  color: #fff0cf;
-  border-color: #b29ac7;
-  box-shadow: 0 3px 0 #211f38;
-}
-
-.portfolio-background.night-mode .language-toggle button.active {
-  background: #6a587f;
-}
-
-
-/* Layout fixes */
-.welcome-card {
-  width: 400px;
-  max-width: calc(100vw - 40px);
-  padding: 8px 10px;
-}
-
-.game-nav {
-  left: auto;
-  right: 280px;
-  max-width: calc(100% - 300px);
-}
-
+/* =========================================
+   CV WINDOW
+========================================= */
 
 .cv-overlay {
   position: fixed;
@@ -928,214 +677,576 @@ body {
 .cv-options a:hover {
   background: #ffcf75;
 }
-.cv-social-link {
-  appearance: none;
-  background: transparent;
-  border: none;
-  padding: 0;
-  margin: 0;
-  color: inherit;
+
+/* =========================================
+   POPUP WINDOWS
+========================================= */
+
+.about-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
   display: flex;
   align-items: center;
   justify-content: center;
-  cursor: pointer;
-  box-shadow: none;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow: auto;
+  background: rgba(0, 0, 0, 0.45);
 }
 
-.cv-social-link svg {
-  width: 32px;
-  height: 32px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.question-block {
-  cursor: pointer;
-  pointer-events: auto;
-  touch-action: manipulation;
-}
-.question-block {
-  cursor: pointer;
-  pointer-events: auto;
-  touch-action: manipulation;
+/* =========================================
+   NIGHT MODE
+========================================= */
+
+.portfolio-background.night-mode .nav-button {
+  background-color: #514365;
+  color: #fff0cf;
+  border-color: #30243b;
 }
 
-/* MOBILE GAME LAYOUT ONLY */
+.portfolio-background.night-mode .nav-button:hover {
+  background-color: #6a587f;
+}
+
+.portfolio-background.night-mode .welcome-card {
+  background-color: #242642;
+  color: #fff0cf;
+  border-color: #88709f;
+}
+
+.portfolio-background.night-mode .theme-toggle {
+  background-color: #514365;
+  color: #fff0cf;
+  border-color: #b29ac7;
+}
+
+.portfolio-background.night-mode .about-overlay {
+  background: rgba(5, 8, 25, 0.55);
+}
+
+.portfolio-background.night-mode .about-window,
+.portfolio-background.night-mode .skills-window,
+.portfolio-background.night-mode .projects-window,
+.portfolio-background.night-mode .contact-window {
+  background-color: #242642;
+  color: #fff0cf;
+  border-color: #88709f;
+  box-shadow: 0 6px 0 #15152b;
+}
+
+.portfolio-background.night-mode .about-header,
+.portfolio-background.night-mode .skills-header,
+.portfolio-background.night-mode .projects-header,
+.portfolio-background.night-mode .contact-header {
+  background-color: #514365;
+  color: #fff0cf;
+  border-color: #88709f;
+}
+
+.portfolio-background.night-mode .about-close,
+.portfolio-background.night-mode .skills-close,
+.portfolio-background.night-mode .projects-close,
+.portfolio-background.night-mode .contact-close {
+  background-color: #302b43;
+  color: #fff0cf;
+  border-color: #b29ac7;
+}
+
+.portfolio-background.night-mode .skill-list span {
+  background-color: #353653;
+  color: #fff0cf;
+  border-color: #88709f;
+}
+
+.portfolio-background.night-mode .projects-links a,
+.portfolio-background.night-mode .contact-links a {
+  background-color: #514365;
+  color: #fff0cf;
+  border-color: #b29ac7;
+  box-shadow: 0 3px 0 #15152b;
+}
+
+.portfolio-background.night-mode .controls-sign {
+  background-color: #292642;
+  color: #fff0cf;
+  border-color: #88709f;
+  box-shadow: 0 6px 0 #17152b;
+}
+
+.portfolio-background.night-mode .controls-sign .sign-content {
+  background-color: #35304f;
+  color: #fff0cf;
+}
+
+.portfolio-background.night-mode .controls-sign .key {
+  background-color: #514365;
+  color: #fff0cf;
+  border-color: #b29ac7;
+}
+
+.portfolio-background.night-mode .world-label {
+  background-color: #514365;
+  color: #fff0cf;
+  border-color: #b29ac7;
+  box-shadow: 0 3px 0 #211f38;
+}
+
+.portfolio-background.night-mode .social-bar {
+  background: #3b3858;
+  border-color: #a78bba;
+  box-shadow: 0 4px 0 #211f38;
+}
+
+.portfolio-background.night-mode .social-link {
+  color: #fff0cf;
+}
+
+.portfolio-background.night-mode .social-link:hover {
+  color: #f4b7d5;
+}
+
+.portfolio-background.night-mode .language-toggle button {
+  background: #514365;
+  color: #fff0cf;
+  border-color: #b29ac7;
+  box-shadow: 0 3px 0 #211f38;
+}
+
+.portfolio-background.night-mode .language-toggle button.active {
+  background: #6a587f;
+}
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (min-width: 601px) and (max-width: 1000px) {
+  .game-nav {
+    left: 12px;
+    right: 12px;
+    top: 12px;
+    max-width: none;
+    flex-wrap: wrap;
+  }
+
+  .welcome-card {
+    top: 105px;
+    left: 16px;
+    width: min(420px, calc(100% - 32px));
+  }
+
+  .language-toggle {
+    top: 60px;
+    right: 16px;
+  }
+
+  .theme-toggle {
+    top: 60px;
+    right: auto;
+    left: 16px;
+  }
+
+  .controls-sign {
+    left: 16px;
+    top: auto;
+    bottom: 90px;
+    width: 180px;
+    font-size: 14px;
+  }
+
+  .social-bar {
+    left: auto;
+    right: 16px;
+    bottom: 12px;
+    transform: none;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
 @media (max-width: 600px) {
+
+  /* Main screen */
+
+  .portfolio-background {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    min-height: 550px;
+    overflow: hidden;
+    background-size: auto 100%;
+    background-position: center bottom;
+  }
+
+  /* Navigation: one neat row */
+
+  .game-nav {
+    position: absolute;
+    top: 10px;
+    left: 8px;
+    right: 8px;
+    width: auto;
+    max-width: none;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 5px;
+    z-index: 30;
+  }
+
+  .nav-button {
+    min-width: 0;
+    width: 100%;
+    min-height: 36px;
+    padding: 5px 2px;
+    gap: 2px;
+    border-width: 2px;
+    border-radius: 6px;
+    font-size: clamp(7px, 2.2vw, 9px);
+  }
+
+  .nav-button span {
+    font-size: clamp(9px, 2.6vw, 12px);
+  }
+
+  /* Theme and language controls */
+
+  .theme-toggle {
+    top: 57px;
+    left: 10px;
+    right: auto;
+    min-height: 34px;
+    padding: 5px 9px;
+    font-size: 11px;
+    z-index: 30;
+  }
+
+  .language-toggle {
+    top: 57px;
+    right: 10px;
+    gap: 5px;
+    z-index: 30;
+  }
+
+  .language-toggle button {
+    min-height: 34px;
+    padding: 5px 8px;
+    border-width: 2px;
+    font-size: 10px;
+  }
+
+  /* Welcome card */
+
+  .welcome-card {
+    top: 112px;
+    left: 12px;
+    width: calc(100% - 24px);
+    max-width: none;
+    padding: 12px 14px;
+    border-width: 3px;
+  }
+
+  .welcome-card h1 {
+    margin-bottom: 7px;
+    font-size: clamp(18px, 5vw, 22px);
+    line-height: 1.2;
+  }
+
+  .welcome-card p {
+    font-size: clamp(12px, 3.5vw, 15px);
+    line-height: 1.4;
+  }
+
+  .welcome-heart {
+    font-size: 18px;
+  }
+
+  /* Game blocks */
+
+  .world-item {
+    gap: 5px;
+  }
+
   .world-about {
-    left: 8%;
-    top: 48%;
+    left: 12%;
+    top: 56%;
+    transform: translateX(-50%);
   }
 
   .world-skills {
-    left: 29%;
-    top: 44%;
+    left: 37%;
+    top: 51%;
+    transform: translateX(-50%);
   }
 
   .world-projects {
-    left: 52%;
-    top: 48%;
+    left: 63%;
+    top: 56%;
+    transform: translateX(-50%);
   }
 
   .world-contact {
-    left: 75%;
-    top: 44%;
+    left: 88%;
+    top: 51%;
+    transform: translateX(-50%);
+  }
+
+  .world-label {
+    padding: 4px 5px;
+    font-size: 9px;
+    white-space: nowrap;
+    line-height: 1;
   }
 
   .question-block {
-    width: 36px;
-    height: 36px;
-    font-size: 25px;
+    width: 38px;
+    height: 38px;
+    font-size: 26px;
   }
 
   .grass-platform {
     width: 48px;
     height: 18px;
   }
-}
 
-/* MOBILE LAYOUT CLEANUP */
-@media (max-width: 600px) {
-  /* Hide the large desktop instruction sign */
+  /* Character: keep collision dimensions matched */
+
+  .player {
+    width: 160px;
+    height: 255px;
+    z-index: 6;
+  }
+
+  /* Hide desktop instruction sign */
+
   .controls-sign {
     display: none;
   }
 
-  /* Keep language buttons in the top-right */
-  .language-toggle {
-    top: 52px;
-    right: 12px;
-    z-index: 30;
-  }
-
-  /* Keep the theme button below the navigation */
-  .theme-toggle {
-    top: 52px;
-    left: 12px;
-    right: auto;
-    z-index: 30;
-  }
-
-  /* Centre the social bar */
-  .social-bar {
-    left: 50%;
-    right: auto;
-    transform: translateX(-50%);
-    bottom: 10px;
-    width: max-content;
-    max-width: calc(100% - 20px);
-    z-index: 20;
-  }
-}
-
-/* Mobile help */
-.mobile-help {
-  display: none;
-}
-
-@media (max-width: 600px) {
-  .controls-sign {
-    display: none;
-  }
+  /* Mobile help button */
 
   .mobile-help {
     display: block;
     position: absolute;
     left: 12px;
-    bottom: 65px;
-    z-index: 30;
-  }
-
-  .mobile-help-button {
-    width: 38px;
-    height: 38px;
-    background: #ffe8bd;
-    color: #392719;
-    border: 3px solid #754323;
-    border-radius: 7px;
-    box-shadow: 0 3px 0 #4b2b1b;
-    font-size: 22px;
-    font-weight: bold;
-    cursor: pointer;
-  }
-
-  .mobile-help-panel {
-    position: absolute;
-    bottom: 48px;
-    left: 0;
-    width: 175px;
-    padding: 10px;
-    background: #ffe8bd;
-    color: #392719;
-    border: 3px solid #754323;
-    box-shadow: 4px 4px 0 #4b2b1b;
-    font-family: monospace;
-    font-size: 12px;
-  }
-
-  .mobile-help-panel p {
-    margin: 6px 0;
-  }
-}
-
-/* Mobile: align labels and question blocks */
-@media (max-width: 600px) {
-  .world-item {
-    gap: 5px;
-  }
-
-  .world-label {
-    margin: 0;
-    line-height: 1;
-    padding: 4px 6px;
-  }
-
-  .question-block {
-    margin: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .grass-platform {
-    margin-top: 0;
-  }
-}
-
-/* Mobile game touch controls */
-.mobile-game-controls {
-  display: none;
-}
-
-@media (max-width: 600px) {
-  .mobile-game-controls {
-    display: flex;
-    position: absolute;
-    bottom: 85px;
-    left: 50%;
-    transform: translateX(-50%);
-    gap: 18px;
+    bottom: 88px;
     z-index: 40;
   }
 
-  .mobile-game-controls button {
-    width: 55px;
-    height: 55px;
-    border: 3px solid #754323;
-    border-radius: 10px;
-    background: #ffe8bd;
-    color: #392719;
-    box-shadow: 0 4px 0 #4b2b1b;
-    font-size: 30px;
-    font-weight: bold;
-    touch-action: none;
-    user-select: none;
+  .mobile-help-button {
+    width: 42px;
+    height: 42px;
+    font-size: 22px;
   }
 
-  .mobile-game-controls button:active {
-    transform: translateY(3px);
-    box-shadow: 0 1px 0 #4b2b1b;
+  .mobile-help-panel {
+    width: 175px;
+    font-size: 12px;
+  }
+
+  /* Mobile movement controls */
+
+  .mobile-game-controls {
+    display: flex;
+    position: absolute;
+    left: 50%;
+    bottom: 12px;
+    transform: translateX(-50%);
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    z-index: 45;
+    width: max-content;
+  }
+
+  .mobile-game-controls button {
+    width: 48px;
+    height: 48px;
+    font-size: 25px;
+    border-width: 2px;
+    border-radius: 8px;
+  }
+
+  /* Social links above movement controls */
+
+  .social-bar {
+    left: auto;
+    right: 12px;
+    bottom: 76px;
+    transform: none;
+    width: max-content;
+    max-width: calc(100% - 75px);
+    gap: 7px;
+    padding: 4px 9px;
+    z-index: 35;
+  }
+
+  .social-link {
+    width: 27px;
+    height: 27px;
+  }
+
+  .social-link svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .cv-social-link svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  /* Popup spacing */
+
+  .about-overlay {
+    padding: 12px;
+  }
+
+  .cv-window {
+    width: calc(100% - 24px);
+    max-width: 390px;
+    padding: 28px 18px;
+  }
+
+  .cv-window h2 {
+    font-size: 17px;
+  }
+
+  .cv-window p {
+    font-size: 20px;
+  }
+
+}
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 380px) {
+
+  .game-nav {
+    gap: 3px;
+    left: 5px;
+    right: 5px;
+  }
+
+  .nav-button {
+    font-size: 7px;
+    padding: 4px 1px;
+  }
+
+  .theme-toggle {
+    font-size: 10px;
+    padding: 4px 7px;
+  }
+
+  .language-toggle button {
+    padding: 4px 6px;
+    font-size: 9px;
+  }
+
+  .world-about {
+    left: 10%;
+  }
+
+  .world-skills {
+    left: 36%;
+  }
+
+  .world-projects {
+    left: 64%;
+  }
+
+  .world-contact {
+    left: 90%;
+  }
+
+  .mobile-game-controls {
+    gap: 8px;
+  }
+
+  .mobile-game-controls button {
+    width: 44px;
+    height: 44px;
+  }
+
+}
+
+/* MOBILE SPACING FIX — FINAL OVERRIDES */
+@media (max-width: 600px) {
+
+  /* Move game controls up and make them compact */
+  .mobile-game-controls {
+    bottom: 105px !important;
+    left: 50%;
+    gap: 14px;
+    transform: translateX(-50%);
+  }
+
+  .mobile-game-controls button {
+    width: 34px !important;
+    height: 34px !important;
+    min-width: 34px;
+    padding: 0;
+    font-size: 19px;
+    border-width: 2px;
+    border-radius: 6px;
+  }
+
+  /* Keep help button separate from movement controls */
+  .mobile-help {
+    left: 12px;
+    bottom: 105px !important;
+  }
+
+  .mobile-help-button {
+    width: 32px;
+    height: 32px;
+    font-size: 17px;
+  }
+
+  /* Social icons stay at the bottom */
+  .social-bar {
+    bottom: 12px !important;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    gap: 9px;
+    padding: 3px 10px;
+  }
+
+  .social-link {
+    width: 23px;
+    height: 23px;
+  }
+
+  .social-link svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  /* Smaller question blocks */
+  .question-block {
+    width: 26px !important;
+    height: 26px !important;
+    font-size: 18px;
+  }
+
+  .grass-platform {
+    width: 36px;
+    height: 13px;
+  }
+
+  /* Move game blocks slightly higher */
+  .world-about,
+  .world-projects {
+    top: 50%;
+  }
+
+  .world-skills,
+  .world-contact {
+    top: 45%;
   }
 }
