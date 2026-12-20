@@ -26,7 +26,10 @@ function App() {
   const GROUND_LEVEL = 35
 
   const [isNight, setIsNight] = useState(false)
-  const [playerX, setPlayerX] = useState(window.innerWidth / 2 - 75)
+  const [playerX, setPlayerX] = useState(
+  window.innerWidth <= 600 ? 12 : window.innerWidth / 2 - 75
+)
+
   const [playerY, setPlayerY] = useState(GROUND_LEVEL)
   const [isJumping, setIsJumping] = useState(false)
   const [direction, setDirection] = useState('right')
@@ -41,7 +44,25 @@ function App() {
   const [signOffset, setSignOffset] = useState({ x: 0, y: 0 })
 
   const mainRef = useRef(null)
-  const playerXRef = useRef(window.innerWidth / 2 - 75)
+const playerXRef = useRef(
+  window.innerWidth <= 600 ? 12 : window.innerWidth / 2 - 75
+)
+const [showMobileHelp, setShowMobileHelp] = useState(false)
+const startMobileMove = (key) => {
+  keysPressed.current[key] = true
+}
+
+const stopMobileMove = (key) => {
+  keysPressed.current[key] = false
+}
+
+const jumpMobile = () => {
+  if (grounded.current) {
+    velocityY.current = 14
+    grounded.current = false
+    setIsJumping(true)
+  }
+}
   const playerYRef = useRef(GROUND_LEVEL)
   const velocityY = useRef(0)
   const grounded = useRef(true)
@@ -51,8 +72,9 @@ function App() {
   useEffect(() => {
     const GRAVITY = 0.55
     const JUMP_POWER = 14
-    const PLAYER_WIDTH = 180
-    const PLAYER_HEIGHT = 296
+  const PLAYER_WIDTH = 180
+const PLAYER_HEIGHT = 296
+
 
     let animationFrame
     let previousTime = 0
@@ -104,24 +126,66 @@ function App() {
         const right = keys.ArrowRight
         const running = keys.Shift === true
 
-        // Move left and right
-        if (left || right) {
-          const directionValue = left && !right ? -1 : 1
-          const speed = running ? 8 : 4
+// Move left and right
+if (left || right) {
+  const directionValue = left && !right ? -1 : 1
+  const speed = running ? 8 : 4
 
-          playerXRef.current = Math.max(
-            0,
-            Math.min(
-              main.clientWidth - PLAYER_WIDTH,
-              playerXRef.current + directionValue * speed * delta
-            )
-          )
+  const nextX = Math.max(
+    0,
+    Math.min(
+      main.clientWidth - PLAYER_WIDTH,
+      playerXRef.current + directionValue * speed * delta
+    )
+  )
 
-          setDirection(directionValue < 0 ? 'left' : 'right')
-          setMovement(running ? 'run' : 'walk')
-        } else {
-          setMovement('idle')
-        }
+  const sign = main.querySelector('.controls-sign')
+
+  if (sign && window.innerWidth > 600) {
+    const signRect = sign.getBoundingClientRect()
+    const mainRect = main.getBoundingClientRect()
+
+    const signLeft = signRect.left - mainRect.left
+    const signRight = signRect.right - mainRect.left
+    const signTop = signRect.top - mainRect.top
+    const signBottom = signRect.bottom - mainRect.top
+
+    const playerTop =
+      main.clientHeight - PLAYER_HEIGHT - playerYRef.current
+
+    const playerBottom = playerTop + PLAYER_HEIGHT
+
+    const overlapsVertically =
+      playerBottom > signTop && playerTop < signBottom
+
+    const CHARACTER_COLLISION_LEFT = 65
+const CHARACTER_COLLISION_RIGHT = 115
+    const nextPlayerLeft = nextX + CHARACTER_COLLISION_LEFT
+    const nextPlayerRight = nextX + CHARACTER_COLLISION_RIGHT
+
+    const overlapsHorizontally =
+      nextPlayerRight > signLeft &&
+      nextPlayerLeft < signRight
+
+    if (overlapsVertically && overlapsHorizontally) {
+      if (directionValue > 0) {
+        playerXRef.current = signLeft - CHARACTER_COLLISION_RIGHT
+      } else {
+        playerXRef.current = signRight - CHARACTER_COLLISION_LEFT
+      }
+    } else {
+      playerXRef.current = nextX
+    }
+  } else {
+    playerXRef.current = nextX
+  }
+
+  setDirection(directionValue < 0 ? 'left' : 'right')
+  setMovement(running ? 'run' : 'walk')
+} else {
+  setMovement('idle')
+}
+
 
         // Apply gravity
         const previousY = playerYRef.current
@@ -262,6 +326,13 @@ function App() {
     }
   }, [])
 
+  const openSection = (section) => {
+  if (section === 'about') setShowAbout(true)
+  if (section === 'skills') setShowSkills(true)
+  if (section === 'projects') setShowProjects(true)
+  if (section === 'contact') setShowContact(true)
+}
+
   const currentBackground = isNight
     ? nightBackground
     : dayBackground
@@ -393,44 +464,56 @@ function App() {
         <div className="world-item world-about">
           <div className="world-label">{t('nav.about')}</div>
           <div
-            className={`question-block ${bouncingBrick === 'about' ? 'brick-bounce' : ''}`}
-            data-block="about"
-          >
-            ?
-          </div>
+  className={`question-block ${bouncingBrick === 'about' ? 'brick-bounce' : ''}`}
+  data-block="about"
+  onClick={() => openSection('about')}
+  role="button"
+  tabIndex={0}
+>
+  ?
+</div>
           <div className="grass-platform" />
         </div>
 
         <div className="world-item world-skills">
           <div className="world-label">{t('nav.skills')}</div>
-          <div
-            className={`question-block ${bouncingBrick === 'skills' ? 'brick-bounce' : ''}`}
-            data-block="skills"
-          >
-            ?
-          </div>
+         <div
+  className={`question-block ${bouncingBrick === 'skills' ? 'brick-bounce' : ''}`}
+  data-block="skills"
+  onClick={() => openSection('skills')}
+  role="button"
+  tabIndex={0}
+>
+  ?
+</div>
           <div className="grass-platform" />
         </div>
 
         <div className="world-item world-projects">
           <div className="world-label">{t('nav.projects')}</div>
-          <div
-            className={`question-block ${bouncingBrick === 'projects' ? 'brick-bounce' : ''}`}
-            data-block="projects"
-          >
-            ?
-          </div>
+         <div
+  className={`question-block ${bouncingBrick === 'projects' ? 'brick-bounce' : ''}`}
+  data-block="projects"
+  onClick={() => openSection('projects')}
+  role="button"
+  tabIndex={0}
+>
+  ?
+</div>
           <div className="grass-platform" />
         </div>
 
         <div className="world-item world-contact">
           <div className="world-label">{t('nav.contact')}</div>
-          <div
-            className={`question-block ${bouncingBrick === 'contact' ? 'brick-bounce' : ''}`}
-            data-block="contact"
-          >
-            ?
-          </div>
+         <div
+  className={`question-block ${bouncingBrick === 'contact' ? 'brick-bounce' : ''}`}
+  data-block="contact"
+  onClick={() => openSection('contact')}
+  role="button"
+  tabIndex={0}
+>
+  ?
+</div>
           <div className="grass-platform" />
         </div>
       </div>
@@ -497,6 +580,49 @@ function App() {
           </div>
         </div>
       </section>
+
+      {/* Mobile help button */}
+      <div className="mobile-help">
+        <button
+          className="mobile-help-button"
+          onClick={() => setShowMobileHelp((previous) => !previous)}
+          aria-label="Toggle game instructions"
+        >
+          ?
+        </button>
+
+        {showMobileHelp && (
+          <div className="mobile-help-panel">
+            <p>← → Move</p>
+            <p>↑ Jump</p>
+            <p>? Hit blocks to explore!</p>
+          </div>
+        )}
+      </div>
+      <div className="mobile-game-controls">
+  <button
+    onPointerDown={() => startMobileMove('ArrowLeft')}
+    onPointerUp={() => stopMobileMove('ArrowLeft')}
+    onPointerLeave={() => stopMobileMove('ArrowLeft')}
+    onPointerCancel={() => stopMobileMove('ArrowLeft')}
+  >
+    ←
+  </button>
+
+  <button
+    onPointerDown={() => startMobileMove('ArrowRight')}
+    onPointerUp={() => stopMobileMove('ArrowRight')}
+    onPointerLeave={() => stopMobileMove('ArrowRight')}
+    onPointerCancel={() => stopMobileMove('ArrowRight')}
+  >
+    →
+  </button>
+
+  <button onPointerDown={jumpMobile}>
+    ↑
+  </button>
+</div>
+
 
       {/* Navigation */}
       <nav className="game-nav" aria-label="Main navigation">

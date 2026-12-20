@@ -213,7 +213,7 @@ body {
   height: 300px;
   object-fit: contain;
   image-rendering: pixelated;
-  z-index: 3;
+  z-index: 6;
   background: transparent;
   user-select: none;
   pointer-events: none;
@@ -950,4 +950,192 @@ body {
   stroke-width: 1.8;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+.question-block {
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+.question-block {
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+
+/* MOBILE GAME LAYOUT ONLY */
+@media (max-width: 600px) {
+  .world-about {
+    left: 8%;
+    top: 48%;
+  }
+
+  .world-skills {
+    left: 29%;
+    top: 44%;
+  }
+
+  .world-projects {
+    left: 52%;
+    top: 48%;
+  }
+
+  .world-contact {
+    left: 75%;
+    top: 44%;
+  }
+
+  .question-block {
+    width: 36px;
+    height: 36px;
+    font-size: 25px;
+  }
+
+  .grass-platform {
+    width: 48px;
+    height: 18px;
+  }
+}
+
+/* MOBILE LAYOUT CLEANUP */
+@media (max-width: 600px) {
+  /* Hide the large desktop instruction sign */
+  .controls-sign {
+    display: none;
+  }
+
+  /* Keep language buttons in the top-right */
+  .language-toggle {
+    top: 52px;
+    right: 12px;
+    z-index: 30;
+  }
+
+  /* Keep the theme button below the navigation */
+  .theme-toggle {
+    top: 52px;
+    left: 12px;
+    right: auto;
+    z-index: 30;
+  }
+
+  /* Centre the social bar */
+  .social-bar {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    bottom: 10px;
+    width: max-content;
+    max-width: calc(100% - 20px);
+    z-index: 20;
+  }
+}
+
+/* Mobile help */
+.mobile-help {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .controls-sign {
+    display: none;
+  }
+
+  .mobile-help {
+    display: block;
+    position: absolute;
+    left: 12px;
+    bottom: 65px;
+    z-index: 30;
+  }
+
+  .mobile-help-button {
+    width: 38px;
+    height: 38px;
+    background: #ffe8bd;
+    color: #392719;
+    border: 3px solid #754323;
+    border-radius: 7px;
+    box-shadow: 0 3px 0 #4b2b1b;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  .mobile-help-panel {
+    position: absolute;
+    bottom: 48px;
+    left: 0;
+    width: 175px;
+    padding: 10px;
+    background: #ffe8bd;
+    color: #392719;
+    border: 3px solid #754323;
+    box-shadow: 4px 4px 0 #4b2b1b;
+    font-family: monospace;
+    font-size: 12px;
+  }
+
+  .mobile-help-panel p {
+    margin: 6px 0;
+  }
+}
+
+/* Mobile: align labels and question blocks */
+@media (max-width: 600px) {
+  .world-item {
+    gap: 5px;
+  }
+
+  .world-label {
+    margin: 0;
+    line-height: 1;
+    padding: 4px 6px;
+  }
+
+  .question-block {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .grass-platform {
+    margin-top: 0;
+  }
+}
+
+/* Mobile game touch controls */
+.mobile-game-controls {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .mobile-game-controls {
+    display: flex;
+    position: absolute;
+    bottom: 85px;
+    left: 50%;
+    transform: translateX(-50%);
+    gap: 18px;
+    z-index: 40;
+  }
+
+  .mobile-game-controls button {
+    width: 55px;
+    height: 55px;
+    border: 3px solid #754323;
+    border-radius: 10px;
+    background: #ffe8bd;
+    color: #392719;
+    box-shadow: 0 4px 0 #4b2b1b;
+    font-size: 30px;
+    font-weight: bold;
+    touch-action: none;
+    user-select: none;
+  }
+
+  .mobile-game-controls button:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 #4b2b1b;
+  }
 }
