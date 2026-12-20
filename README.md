@@ -1,18 +1,20 @@
 # ♡ My Interactive Developer Portfolio
 
+🌐 **Live Portfolio:** [Visit My Portfolio](https://my-portfolio-cq4.pages.dev/)
+
 Welcome to my personal portfolio! This project is an interactive, pixel-art-inspired website where I showcase my background, technical skills, projects and contact information.
 
 Built with React and Vite, the portfolio combines a playful retro-game aesthetic with an interactive experience.
 
 ## ✨ Features
 
-- **Interactive pixel-art world** – Explore the portfolio using a game-inspired character.
-- **Character movement** – Move, jump and interact with different elements.
-- **Interactive sections** – Discover About, Skills, Projects and Contact through interactive blocks.
-- **English and Finnish** – Switch between two languages.
-- **Day and night themes** – Change the visual atmosphere.
-- **CV downloads** – View my CV in English or Finnish.
-- **Responsive interface** – Designed to work across different screen sizes.
+- Interactive pixel-art world – Explore the portfolio using a game-inspired character.
+- Character movement – Move, jump and interact with different elements.
+- Interactive sections – Discover About, Skills, Projects and Contact through interactive blocks.
+- English and Finnish – Switch between two languages.
+- Day and night themes – Change the visual atmosphere.
+- CV downloads – View my CV in English or Finnish.
+- Responsive interface – Designed to work across different screen sizes.
 
 ## 🛠️ Technologies
 
@@ -28,64 +30,50 @@ Built with React and Vite, the portfolio combines a playful retro-game aesthetic
 
 ```text
 my-portfolio/
-│
 ├── public/
-│   └── Static public files
-│
 ├── src/
 │   ├── assets/
-│   │   ├── Images
-│   │   ├── Character sprites
-│   │   ├── Backgrounds
-│   │   └── CV documents
-│   │
 │   ├── locales/
 │   │   ├── en/
 │   │   └── fi/
-│   │
-│   ├── About.jsx
-│   ├── Skills.jsx
-│   ├── Projects.jsx
-│   ├── Contact.jsx
+│   ├── components/
 │   ├── App.jsx
 │   ├── App.css
 │   ├── index.css
 │   ├── i18n.js
 │   └── main.jsx
-│
 ├── index.html
 ├── package.json
-├── vite.config.js
-└── README.md
+└── vite.config.js
 ```
 
 ## 🚀 Getting Started
 
-### 1. Clone the repository
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/Mishomoon/my-portfolio.git
 ```
 
-### 2. Navigate to the project folder
+2. Navigate to the project folder:
 
 ```bash
 cd my-portfolio
 ```
 
-### 3. Install dependencies
+3. Install dependencies:
 
 ```bash
 npm install
 ```
 
-### 4. Start the development server
+4. Start the development server:
 
 ```bash
 npm run dev
 ```
 
-### 5. Create a production build
+5. Create a production build:
 
 ```bash
 npm run build
@@ -93,16 +81,13 @@ npm run build
 
 ## 👩‍💻 About Me
 
-I'm an IT student at Oulu University of Applied Sciences (OAMK), interested in software development, web technologies and creating interactive digital experiences.
+I'm third year IT student at Oulu University of Applied Sciences (OAMK), interested in software development, web technologies and creating interactive digital experiences.
 
 I enjoy learning new technologies and turning creative ideas into functional projects.
 
 ## 🔗 Connect With Me
 
+- **Portfolio:** [my-portfolio-cq4.pages.dev](https://my-portfolio-cq4.pages.dev/)
 - **GitHub:** [Mishomoon](https://github.com/Mishomoon)
 - **LinkedIn:** [Mashair Jafer](https://www.linkedin.com/in/mashair-jafer-9097232aa/)
 - **Email:** mashairjafer3@gmail.com
-
----
-
-*Made with ♡ and a little pixel magic.*
