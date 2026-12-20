@@ -58,7 +58,7 @@ const stopMobileMove = (key) => {
 
 const jumpMobile = () => {
   if (grounded.current) {
-    velocityY.current = 14
+    velocityY.current = 18
     grounded.current = false
     setIsJumping(true)
   }
@@ -131,13 +131,18 @@ if (left || right) {
   const directionValue = left && !right ? -1 : 1
   const speed = running ? 8 : 4
 
-  const nextX = Math.max(
-    0,
-    Math.min(
-      main.clientWidth - PLAYER_WIDTH,
-      playerXRef.current + directionValue * speed * delta
-    )
+ const maxPlayerX =
+  window.innerWidth <= 600
+    ? main.clientWidth - 120
+    : main.clientWidth - PLAYER_WIDTH
+
+const nextX = Math.max(
+  0,
+  Math.min(
+    maxPlayerX,
+    playerXRef.current + directionValue * speed * delta
   )
+)
 
   const sign = main.querySelector('.controls-sign')
 
@@ -223,11 +228,13 @@ const CHARACTER_COLLISION_RIGHT = 115
             const blockBottom = rect.bottom - mainRect.top
             const blockTop = rect.top - mainRect.top
 
-            const horizontalInset = window.innerWidth <= 600 ? 0 : 35
+           const isMobile = window.innerWidth <= 600
 
-const overlapsHorizontally =
-  playerRight - horizontalInset > blockLeft &&
-  playerLeft + horizontalInset < blockRight
+const overlapsHorizontally = isMobile
+  ? playerLeft + 20 < blockRight &&
+    playerLeft + 100 > blockLeft
+  : playerRight - 35 > blockLeft &&
+    playerLeft + 35 < blockRight
 
             const hitsUnderside =
   previousTop >= blockBottom - 20 &&
@@ -682,7 +689,7 @@ const overlapsHorizontally =
           className="nav-button"
           onClick={() => setShowProjects(true)}
         >
-          <span>🎮</span> {t('nav.projects')}
+          <span>▣</span> {t('nav.projects')}
         </button>
 
         <button
