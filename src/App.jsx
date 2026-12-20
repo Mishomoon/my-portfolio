@@ -223,9 +223,11 @@ const CHARACTER_COLLISION_RIGHT = 115
             const blockBottom = rect.bottom - mainRect.top
             const blockTop = rect.top - mainRect.top
 
-            const overlapsHorizontally =
-              playerRight - 35 > blockLeft &&
-              playerLeft + 35 < blockRight
+            const horizontalInset = window.innerWidth <= 600 ? 0 : 35
+
+const overlapsHorizontally =
+  playerRight - horizontalInset > blockLeft &&
+  playerLeft + horizontalInset < blockRight
 
             const hitsUnderside =
               previousTop >= blockBottom &&
