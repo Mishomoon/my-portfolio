@@ -432,10 +432,9 @@
 .world-sections {
   position: absolute;
   inset: 0;
-  z-index: 4;
+  z-index: 10;
   pointer-events: none;
 }
-
 .world-item {
   position: absolute;
   display: flex;
@@ -1248,5 +1247,44 @@
   .world-skills,
   .world-contact {
     top: 45%;
+  }
+}
+
+@media (max-width: 600px) {
+  .mobile-help {
+    display: none;
+  }
+
+  .mobile-game-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    left: 50%;
+    bottom: 105px !important;
+    transform: translateX(-50%);
+    z-index: 45;
+  }
+
+  .mobile-game-controls button {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px;
+    padding: 0;
+    font-size: 19px;
+  }
+
+  .mobile-game-controls .mobile-help-button {
+    position: static;
+    width: 32px !important;
+    height: 32px !important;
+    min-width: 32px;
+    font-size: 17px;
+  }
+
+  .mobile-game-controls .mobile-help-panel {
+    position: absolute;
+    bottom: 45px;
+    left: 0;
   }
 }

@@ -230,10 +230,9 @@ const overlapsHorizontally =
   playerLeft + horizontalInset < blockRight
 
             const hitsUnderside =
-              previousTop >= blockBottom &&
-              playerTop <= blockBottom &&
-              playerTop + PLAYER_HEIGHT > blockTop
-
+  previousTop >= blockBottom - 20 &&
+  playerTop <= blockBottom &&
+  playerBottom > blockTop
             if (overlapsHorizontally && hitsUnderside) {
               // Stop the character passing through the brick
               playerYRef.current =
@@ -601,8 +600,27 @@ const overlapsHorizontally =
           </div>
         )}
       </div>
-      <div className="mobile-game-controls">
+     {/* Mobile game controls */}
+<div className="mobile-game-controls">
+
   <button
+    className="mobile-help-button"
+    onClick={() => setShowMobileHelp((previous) => !previous)}
+    aria-label="Toggle game instructions"
+  >
+    ?
+  </button>
+
+  {showMobileHelp && (
+    <div className="mobile-help-panel">
+      <p>← Move left</p>
+      <p>↑ Jump</p>
+      <p>→ Move right</p>
+    </div>
+  )}
+
+  <button
+    aria-label="Move left"
     onPointerDown={() => startMobileMove('ArrowLeft')}
     onPointerUp={() => stopMobileMove('ArrowLeft')}
     onPointerLeave={() => stopMobileMove('ArrowLeft')}
@@ -612,6 +630,14 @@ const overlapsHorizontally =
   </button>
 
   <button
+    aria-label="Jump"
+    onPointerDown={jumpMobile}
+  >
+    ↑
+  </button>
+
+  <button
+    aria-label="Move right"
     onPointerDown={() => startMobileMove('ArrowRight')}
     onPointerUp={() => stopMobileMove('ArrowRight')}
     onPointerLeave={() => stopMobileMove('ArrowRight')}
@@ -620,9 +646,6 @@ const overlapsHorizontally =
     →
   </button>
 
-  <button onPointerDown={jumpMobile}>
-    ↑
-  </button>
 </div>
 
 
