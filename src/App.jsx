@@ -72,8 +72,8 @@ const jumpMobile = () => {
   useEffect(() => {
     const GRAVITY = 0.55
     const JUMP_POWER = 14
-  const PLAYER_WIDTH = 180
-const PLAYER_HEIGHT = 296
+ const PLAYER_WIDTH = 160
+const PLAYER_HEIGHT = 255
 
 
     let animationFrame

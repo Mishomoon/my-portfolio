@@ -209,8 +209,8 @@ body {
 .player {
   position: absolute;
   bottom: 56%;
-  width: 190px;
-  height: 300px;
+  width: 160px;
+  height: 255px;
   object-fit: contain;
   image-rendering: pixelated;
   z-index: 6;
@@ -477,22 +477,22 @@ body {
 
 .world-about {
   left: 43%;
-  top: 35%;
+  top: 30%;
 }
 
 .world-skills {
   left: 57%;
-  top: 30%;
+  top: 23%;
 }
 
 .world-projects {
   left: 73%;
-  top: 30%;
+  top: 34%;
 }
 
 .world-contact {
   left: 88%;
-  top: 33%;
+  top: 20%;
 }
 
 
